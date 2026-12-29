@@ -1,0 +1,236 @@
+{
+  "format": 1,
+  "name": "Cicak",
+  "author": "afiqiqmal",
+  "licence": "MIT",
+  "description": "A house gecko who sticks to the glass and drops its tail when it is scared, with baby geckos as subagents.",
+  "captain": "captain.glb",
+  "helper": "helper.glb",
+  "style": "cartoon",
+  "view": {
+    "zoom": 0.98,
+    "x": 0.06,
+    "y": 0
+  },
+  "helperView": {
+    "zoom": 0.98,
+    "x": 0.06,
+    "y": 0
+  },
+  "sounds": {
+    "needs_approval": "ask.wav",
+    "your_turn": "done.wav",
+    "failed": "oh-no.wav"
+  },
+  "once": [
+    "Faint"
+  ],
+  "animations": {
+    "idle": [
+      "Sit",
+      "LickEye",
+      "Warm",
+      "Look",
+      "Yawn",
+      "Ceiling"
+    ],
+    "thinking": [
+      "Ponder",
+      "Idea",
+      "Pace",
+      "Ceiling"
+    ],
+    "running_tool": [
+      "Climb",
+      "Type",
+      "TailHammer",
+      "Catch",
+      "Frenzy",
+      "Juggle",
+      "Sprint",
+      "Lift"
+    ],
+    "waiting_subagent": [
+      "Clock",
+      "Tap",
+      "Watch",
+      "Whistle",
+      "LickEye"
+    ],
+    "needs_approval": [
+      "Stick",
+      "Chirp",
+      "Wave",
+      "Sign",
+      "Hop",
+      "Bell"
+    ],
+    "your_turn": [
+      "Gift",
+      "Cheer",
+      "Tada",
+      "Dance",
+      "Chase"
+    ],
+    "failed": [
+      "DropTail",
+      "Rain",
+      "Dizzy",
+      "Sulk",
+      "Faint"
+    ],
+    "unresponsive": [
+      "TwoViews",
+      "Droop",
+      "Doze",
+      "Stare"
+    ],
+    "ended": [
+      "CeilingNap",
+      "Sleep",
+      "Flop"
+    ],
+    "planning": [
+      "Blueprint",
+      "Checklist",
+      "Ponder",
+      "Idea"
+    ],
+    "typing": [
+      "Type",
+      "Frenzy",
+      "Peck",
+      "Groove"
+    ],
+    "hammering": [
+      "TailHammer",
+      "Hammer",
+      "Saw",
+      "Bonk",
+      "Lift"
+    ],
+    "searching": [
+      "Catch",
+      "Magnify",
+      "Spyglass",
+      "Climb",
+      "Look"
+    ],
+    "completed": [
+      "Chase",
+      "AllDone",
+      "Twirl",
+      "Tada",
+      "Cheer"
+    ],
+    "stopped": [
+      "CeilingNap",
+      "Sleep",
+      "Flop"
+    ]
+  },
+  "helperAnimations": {
+    "idle": [
+      "Sit",
+      "LickEye",
+      "Warm",
+      "Look",
+      "Yawn",
+      "Ceiling"
+    ],
+    "thinking": [
+      "Ponder",
+      "Idea",
+      "Pace",
+      "Ceiling"
+    ],
+    "running_tool": [
+      "Climb",
+      "Type",
+      "TailHammer",
+      "Catch",
+      "Frenzy",
+      "Juggle",
+      "Sprint",
+      "Lift"
+    ],
+    "waiting_subagent": [
+      "Clock",
+      "Tap",
+      "Watch",
+      "Whistle",
+      "LickEye"
+    ],
+    "needs_approval": [
+      "Stick",
+      "Chirp",
+      "Wave",
+      "Sign",
+      "Hop",
+      "Bell"
+    ],
+    "your_turn": [
+      "Gift",
+      "Cheer",
+      "Tada",
+      "Dance",
+      "Chase"
+    ],
+    "failed": [
+      "DropTail",
+      "Rain",
+      "Dizzy",
+      "Sulk",
+      "Faint"
+    ],
+    "unresponsive": [
+      "TwoViews",
+      "Droop",
+      "Doze",
+      "Stare"
+    ],
+    "ended": [
+      "CeilingNap",
+      "Sleep",
+      "Flop"
+    ],
+    "planning": [
+      "Blueprint",
+      "Checklist",
+      "Ponder",
+      "Idea"
+    ],
+    "typing": [
+      "Type",
+      "Frenzy",
+      "Peck",
+      "Groove"
+    ],
+    "hammering": [
+      "TailHammer",
+      "Hammer",
+      "Saw",
+      "Bonk",
+      "Lift"
+    ],
+    "searching": [
+      "Catch",
+      "Magnify",
+      "Spyglass",
+      "Climb",
+      "Look"
+    ],
+    "completed": [
+      "Chase",
+      "AllDone",
+      "Twirl",
+      "Tada",
+      "Cheer"
+    ],
+    "stopped": [
+      "CeilingNap",
+      "Sleep",
+      "Flop"
+    ]
+  }
+}
